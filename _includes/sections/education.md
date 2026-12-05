@@ -2,15 +2,14 @@
   <i class="fas fa-graduation-cap" aria-hidden="true"></i>
   <span>Education</span>
 </div>
-## Doctor of Engineering in Cybersecurity
+## PhD
 
 **University of Science and Technology of China (USTC)**  
 Hefei, China  
 **Awarded November 2, 2026**
 
-- CGPA: **3.71/4.00**
-- Dissertation: *Identity-Preserving Controllable Facial Attribute Synthesis via Diffusion Models.*
-- Research focus: Generative AI, diffusion models, multimodal learning, and trustworthy AI.
+- CGPA: **3.70/4.00**
+- Doctoral research focus: **Generative AI**.
 
 ## M.S. in Computer Science
 
