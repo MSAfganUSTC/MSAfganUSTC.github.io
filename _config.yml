@@ -11,9 +11,9 @@ repository: "MSAfganUSTC/MSAfganUSTC.github.io"
 
 author:
   avatar           : "profile.png"
-  bio              : "Artificial Intelligence and Computer Vision Researcher | Generative AI"
+  bio              : "Artificial Intelligence and Computer Vision Researcher (PhD)"
   location         : "Hefei, China"
-  employer         : "University of Science and Technology of China (USTC)"
+  employer         : ""
   uri              : "https://msafganustc.github.io"
   email            : "msafgan@mail.ustc.edu.cn"
   phone            : "+86 13083402573"
