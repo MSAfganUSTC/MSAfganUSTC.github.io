@@ -118,12 +118,12 @@
 
 <article class="publication-card">
   <div class="publication-card__media">
-    <img src="{{ '/images/AAAI-2027-under-review.png' | relative_url }}" alt="AAAI 2027 under-review placeholder" loading="lazy">
+    <img src="{{ '/images/AAAI-2027-under-review.jpg' | relative_url }}" alt="AAAI 2027 under-review placeholder" loading="lazy">
   </div>
   <div class="publication-card__body">
     <h3 class="publication-card__title">Dynamic Feature Learning for Multi-Scenario Person Re-Identification</h3>
     <p class="publication-card__authors">Wajahat Khalid, Bin Liu, Xulin Li, <strong>Muhammad Sher Afgan</strong>.</p>
-    <p class="publication-card__venue"><em>Association for the Advancement of Artificial Intelligence (AAAI)</em>, 2027, <strong>(Under Review)</strong>.</p>
+    <p class="publication-card__venue"><em>IEEE Transactions on Circuits and Systems for Video Technology</em>, 2026, <strong>(Under Review)</strong>.</p>
   </div>
 </article>
 
