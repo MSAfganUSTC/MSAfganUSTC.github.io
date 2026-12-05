@@ -3,6 +3,8 @@ main:
     url: "/#about"
   - title: "Education"
     url: "/#education"
+  - title: "Technical Expertise"
+    url: "/#technical-expertise"
   - title: "Experience"
     url: "/#experience"
   - title: "Ongoing Projects"
