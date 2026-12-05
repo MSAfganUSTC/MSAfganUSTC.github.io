@@ -37,8 +37,16 @@ Selected repositories: [FaceExpr](https://github.com/MSAfganUSTC/FaceExpr) · [D
 {% include sections/education.md %}
 </section>
 
+<section id="technical-expertise" class="cv-section" markdown="1">
+{% include sections/technical_expertise.md %}
+</section>
+
 <section id="experience" class="cv-section" markdown="1">
 {% include sections/experience.md %}
+</section>
+
+<section id="ongoing-projects" class="cv-section" markdown="1">
+{% include sections/ongoing_projects.md %}
 </section>
 
 <section id="publications" class="cv-section" markdown="1">
