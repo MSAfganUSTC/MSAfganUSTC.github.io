@@ -28,4 +28,4 @@ Investigating deep learning and image augmentation methods for diabetic wound as
 
 Investigating uncertainty-aware neuronal soma reference estimation in two-photon calcium imaging by integrating complementary observations across frames. The research aims to distinguish stable estimated spatial support from frame-dependent visible contours while preserving original time-resolved fluorescence measurements for neuronal activity analysis. The proposed workflow emphasizes reference-mask confidence, contour discrepancy analysis, signal fidelity, and interpretable spatial-temporal representations.
 
-![Proposed workflow for reference morphology estimation and fluorescence preservation]({{ '/images/neuron-morphology.png' | relative_url }})
+![Proposed workflow for reference morphology estimation and fluorescence preservation]({{ '/images/neuron-morphology.jpg' | relative_url }})
