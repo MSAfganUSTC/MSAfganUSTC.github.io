@@ -80,7 +80,7 @@
         </a>
       </h3>
 
-      <p class="reference-role">Applied Scientist</p>
+      <p class="reference-role">Researcher</p>
 
       <p>Microsoft · Agentic AI, Computer Vision, and Generative AI</p>
 
