@@ -1,3 +1,4 @@
+
 <div class="cv-section-title">
   <i class="fas fa-flask" aria-hidden="true"></i>
   <span>Ongoing Research Projects</span>
@@ -11,7 +12,7 @@ Investigating contract-gated local agentic AI systems with an emphasis on resour
 
 ![Conceptual workflow of contract-gated agentic AI]({{ '/images/agentic-ai.png' | relative_url }})
 
-<!-- Add the verified project link here, for example: **Code:** [GitHub](https://github.com/OWNER/REPOSITORY) -->
+**Project Website:** [Contract-Gated Local Agentic Systems](https://msafganustc.github.io/Contract-gated-local-agentic-systems/)
 
 ## Medical Image Analysis and Diabetic Wound Assessment
 
